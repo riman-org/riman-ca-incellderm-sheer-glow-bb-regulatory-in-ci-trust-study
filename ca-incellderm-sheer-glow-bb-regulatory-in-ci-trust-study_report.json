@@ -863,5 +863,9 @@
       ],
       "conclusion": "L'étude conclut que, bien que RIMAN Skincare INCELLDERM Sheer Glow BB obtienne une forte acceptation pour sa texture légère et son étiquetage clair des filtres UV minéraux, il fait face à des obstacles significatifs pour traduire la technologie brevetée en confiance des consommateurs sur le marché canadien. Le score NPS négatif (-25.0) et la faible croyance envers les actifs brevetés spécifiques mettent en évidence un fossé entre la conformité réglementaire et la valeur perçue. Les stratégies futures doivent prioriser la diffusion des données cliniques locales pour valider les allégations d'efficacité, convertissant ainsi les observateurs passifs en promoteurs actifs. Améliorer les outils de matching de teintes et simplifier la communication INCI sera crucial pour améliorer la moyenne composite actuelle de 3.38."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
